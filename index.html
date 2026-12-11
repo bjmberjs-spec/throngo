@@ -146,8 +146,8 @@ const foeA=new T.InstancedMesh(poseA,foeMat,MAXV),foeB=new T.InstancedMesh(poseB
 const D=new T.Object3D();
 const SKINS=[['Синички',0x2f8fff,'none',0],['Огурчики',0x3fc24a,'none',150],['Апельсинки',0xff8a1f,'none',150],['Фиалки',0x8b4fe8,'none',200],['Розочки',0xff6ab0,'none',200],
  ['Кепочки',0x2f8fff,'cap',300],['Пираты',0x3a3a4a,'band',350],['Повара',0xffffff,'chef',400],['Ковбои',0xc8843a,'cowboy',450],['Праздник',0xffd23a,'party',500],
- ['Короли',0xe8333f,'crown',800],['Снеговики',0xeaf4ff,'beanie',600],['Мятные',0x5ae6c8,'cap',550],['Шоколадки',0x7a4a2a,'top',700],['Солнышки',0xffe14a,'crown',900],
- ['Космонавты',0xdfe6f0,'helmet',1200],['Ночные',0x2a2f73,'beanie',800],['Лавовые',0xff4a1a,'party',900],['Радуга',0xff5aa8,'crown',1500],['Золотые',0xffc21a,'top',2500],['Алмазные',0x7af3ff,'crown',4000]];
+ ['Короли',0x5a6aff,'crown',800],['Снеговики',0xeaf4ff,'beanie',600],['Мятные',0x5ae6c8,'cap',550],['Шоколадки',0x7a4a2a,'top',700],['Солнышки',0xffe14a,'crown',900],
+ ['Космонавты',0xdfe6f0,'helmet',1200],['Ночные',0x2a2f73,'beanie',800],['Лавовые',0xff9a1a,'party',900],['Радуга',0xff5aa8,'crown',1500],['Золотые',0xffc21a,'top',2500],['Алмазные',0x7af3ff,'crown',4000]];
 function hatGeo(k){let g;if(k==='cap'){g=new T.SphereGeometry(0.22,10,6,0,PI*2,0,PI/2);const v=new T.CylinderGeometry(0.17,0.17,0.03,10);v.translate(0,0,0.17);g=mergeG([g,v]);}
  else if(k==='band')g=new T.TorusGeometry(0.2,0.04,6,16).rotateX(PI/2);
  else if(k==='chef'){g=mergeG([new T.CylinderGeometry(0.16,0.16,0.2,10).translate(0,0.1,0),new T.SphereGeometry(0.2,10,8).translate(0,0.26,0)]);}
